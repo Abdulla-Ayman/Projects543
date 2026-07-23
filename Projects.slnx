@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Dictionary/Dictionary.csproj" />
+  <Project Path="linkedList/linkedList.csproj" />
+  <Project Path="project1/project1.csproj" />
+</Solution>
